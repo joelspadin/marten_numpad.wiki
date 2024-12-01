@@ -6,7 +6,7 @@ To build a Marten Numpad, you will need the following hardware:
 |------|------|-------------|
 | Assembled PCB | 1 | (TODO: link to files and ordering info) |
 | J-Link debug probe | 1 | Required to flash the PCB if you did not get a bootloader flashed by the factory |
-| Tag-Connect TC2030-*-NL cable | 1 | [Select a cable](https://www.tag-connect.com/product-category/products/cables/6-pin-target) that is compatible with your debug probe. |
+| Tag-Connect TC2030 cable | 1 | [Select a cable](https://www.tag-connect.com/product-category/products/cables/6-pin-target) that is compatible with your debug probe. Select the "no legs" (NL) version. |
 | MX switch | 18-22 | |
 | Plate | 1 | ~1.5 mm thick (TODO: link to file and ordering info) |
 | Case top | 1 | 3D printed (TODO: link to file) |

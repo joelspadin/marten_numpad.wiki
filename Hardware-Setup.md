@@ -14,6 +14,7 @@ To build a Marten Numpad, you will need the following hardware:
 | M2 heat set insert | 6 | ~3.6 mm diameter, 3 mm thick. I used [these from CNC Kitchen](https://cnckitchen.store/products/heat-set-insert-m2-x-3-100-pieces). |
 | M2 x 4 mm screw | 6 | 4 mm length, <= 3.5 mm head diameter |
 | 1/4" x 1/8" x 1/16" magnet | 10 | Rectangular neodymium magnets |
+| 6 mm bumpon | 4 | |
 | Li-ion or LiPo battery | 1 | Optional: see battery notes below |
 
 You will also need the following tools:
@@ -70,7 +71,11 @@ TODO
 
    (TODO: add pictures)
 
-11. If you want to add an [encoder](#encoder-module) or [display](#display-module-niceview), pause here and attach the module(s) to the plate before continuing.
+11. Attach the four bumpons to the circular slots on the bottom of the case bottom.
+
+   (TODO: add pictures)
+
+12. If you want to add an [encoder](#encoder-module) or [display](#display-module-niceview), pause here and attach the module(s) to the plate before continuing.
 
 12. Place the PCB below the plate and insert MX switches through the plate and into the PCB. Either place the PCB on a hard surface or support the hot swap sockets from below with your hand while doing this.
 

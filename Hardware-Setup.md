@@ -44,6 +44,8 @@ TODO
 
 ## Numpad Assembly
 
+TODO: add a diagram with top/bottom/left/right/front/back indicators and use those terms throughout the instructions.
+
 1. Place two heat set inserts into the holes on the case bottom and use the soldering iron set to low heat to press them in.
 
    (TODO: add pictures)
@@ -61,11 +63,11 @@ TODO
 
    (TODO: add pictures)
 
-9. Place the power button into the slot in the case bottom and use two M2 screws to attach it. Before tightening the screws, make sure the button is centered and moves freely when pressed from the bottom.
+9. Place the power button into the slot in the case bottom, aligning the two circular holes with the heat set inserts. Use two M2 x 4 mm screws to attach it. Before tightening the screws, adjust the position of the button so it is centered and moves freely when pressed from the bottom.
 
    (TODO: add pictures)
 
-10. Place the plate into the case top and use four M2 screws to attach it.
+10. Place the plate into the case top in the orientation shown below. Use four M2 x 4 mm screws to attach it.
 
    (TODO: add pictures)
 
@@ -75,7 +77,7 @@ TODO
 
 12. If you want to add an [encoder](#encoder-module) or [display](#display-module-niceview), pause here and attach the module(s) to the plate before continuing.
 
-12. Place the PCB below the plate and insert MX switches through the plate and into the PCB. Either place the PCB on a hard surface or support the hot swap sockets from below with your hand while doing this.
+12. Place the PCB below the plate and insert MX switches through the plate and into the PCB. Support the hot swap sockets from below with your hand while doing this.
 
    (TODO: add pictures)
 
@@ -87,18 +89,22 @@ TODO
 
 # Encoder Module
 
-The PCB supports [SKYLOONG keyboard knobs](https://skyloongtech.com/skyloong-keyboard-knobs/), but for a higher quality feel (and slightly taller knob), you can build your own module that uses an EC11 encoder. To build the encoder module, you will need:
+The PCB supports up to two [SKYLOONG keyboard knobs](https://skyloongtech.com/skyloong-keyboard-knobs/), one in each of the top-left and top-right corners. 
+
+For a higher quality feel (and slightly taller knob), you can build your own module that uses an EC11 encoder. To build the encoder module, you will need:
 
 | Part | Qty. | Description |
 |------|------|-------------|
 | PCB | 1 | (TODO: link to files) |
+| Top cover | 1 | 3D printed (TODO: link to file) |
+| Mounting clip | 1 | 3D printed (TODO: link to file) |
 | EC11 encoder | 1 | Bourns PEC11L-4115F-S0020 is the best part I've found for this. |
+| Encoder knob | 1 | [GMMK Pro knobs](https://www.gloriousgaming.com/products/gmmk-pro-keyboard-rotary-knob) work well with the above encoder |
 | Würth 9774005243R | 1 | PCB mount threaded spacer |
 | Mill-Max 811-22-002-30-004101 | 2 | Pogo pins |
 | Texas Instruments TPD1E10B06DYAR | 3 | Optional: adds some ESD protection |
-| Kapton or other insulating tape | | Prevents the PCB from shorting against the switch plate |
-| M2 x ?? screw | 1 | TODO |
-| TODO: mounting hardware | | TODO |
+| Kapton or other insulating tape | | Needed if using a metal switch plate to prevent the PCB from shorting against it. |
+| M2 x 4 mm screw | 1 | 4 mm length, <= 3.5 mm head diameter |
 
 You will also need the following tools:
 
@@ -111,31 +117,98 @@ You will also need the following tools:
 
 ## Encoder Assembly
 
-1. Solder the Würth spacer and (optional) ESD protection diodes to the PCB.
+1. Solder the Würth threaded spacer and (optional) ESD protection diodes to the PCB.
 
    (TODO: add pictures)
+
 2. Wait for the PCB to cool.
 3. Place the pogo pins onto the PCB, then place the positioning jig over top and secure it with an M2 screw.
 
    (TODO: add pictures)
 
 4. Solder the two exposed pogo pin pads.
-5. Remove the jig and solder the remaining two pads.
-6. Place the EC11 encoder onto the top of the PCB and note how far each of the pin legs extends past the bottom of the PCB.
-7. Remove the encoder and cut each of the pin legs short enough that they do not extend past the bottom of the PCB. **Do not cut the two large mounting pins!**
+5. Unscrew and remove the jig.
+6. Solder the remaining two pads.
+7. Place the EC11 encoder onto the top of the PCB and note how far each of the pin legs extends past the bottom of the PCB.
+8. Remove the encoder and cut each of the pin legs short enough that they do not extend past the bottom of the PCB. **Do not cut the two large mounting pins!**
 
    (TODO: add pictures)
 
-8. Solder the encoder to the top of the PCB. Use the top side pads when soldering the five signal pins.
-9. Cover the bottom side pads of the five signal pins with tape.
+9. Solder the encoder to the top of the PCB. Use the top side pads when soldering the five signal pins so the bottom side of the PCB remains flat.
+10. If using a metal switch plate, cover the bottom side pads of the five signal pins with tape.
 
    (TODO: add pictures)
 
-10. TODO: mounting steps
+## Encoder Mounting
+
+1. You will need access to the under side of the switch plate. Remove the case bottom, switches, and PCB if those are installed.
+2. Place the case top and switch plate facing upwards (as if you were typing on it).
+3. Orient the encoder module so the encoder shaft is pointing up. Rotate it so the pogo pins are closer to the divider between the top two rows of the keyboard, then place it into the top-left or top-right hole in the switch plate. The pogo pins should go through the plate, while the encoder PCB should rest on the switch plate.
+
+   (TODO: add pictures)
+
+4. Flip everything over so you can access the under side of the switch plate.
+5. Orient the mounting clip so the beveled side is towards you. Place it over the bottom of the encoder module. The circular hole in the center of the clip should line up with the screw threads on the encoder PCB, and the pogo pins should fit through the two rectangular holes.
+
+   (TODO: add pictures)
+
+6. Align the mounting clip so it slots into the switch plate. The encoder module and mounting clip should no longer be able to move horizontally or vertically.
+7. Attach the mounting clip to the encoder module using an M2 x 4 mm screw through the center hole. Stop tightening once you feel some resistance. Over tightening this screw may damage the PCB.
+
+   (TODO: add pictures)
+
+8. Flip everything back over to access the top side.
+9. Orient the top cover so the flat side is towards you. Place it over the encoder shaft and rotate it so it is flush with the three walls of the case (one side is slightly shorter so it won't interfere with key caps). Press it down until the top is flush with the top of the case.
+
+   (TODO: add pictures)
+
+10. Press the knob onto the encoder shaft. If using a knob with a set screw, rotate the set screw to align with the flat side of the encoder shaft and tighten it.
 
 # Display Module: nice!view
 
+To build the nice!view display module, you will need:
+
+| Part | Qty. | Description |
+|------|------|-------------|
+| PCB | 1 | (TODO: link to files) |
+| Display holder | 1 | 3D printed (TODO: link to file) |
+| Mounting clip | 1 | 3D printed (TODO: link to file) |
+| V-shaped clip | 1 | 3D printed (TODO: link to file) |
+| 1 mm acrylic sheet | 1 | Laser cut and engraved (TODO: link to file) |
+| Mill-Max 821-22-005-10-001101 | 1 | Strip of 5 pogo pins |
+| Molex 5051100692 | 1 | FPC connector |
+| M2 x 8 mm screw | 1 | 8 mm length, <= 3.5 mm head diameter |
+| M2 hex nut | 2 | <= 6 mm diameter, <= 1.6 mm thickness |
+| Paint | | Optional: used to color the margins around the display |
+| CA glue | | Used to adhere the acrylic plate to the display holder |
+
+## 3D Printing Instructions
+
 TODO
+
+## Acrylic Sheet Preparation
+
+TODO
+
+## Display PCB
+
+TODO
+
+## Display Assembly
+
+TODO
+
+## Display Mounting
+
+1. Orient the display holder so the rectangular hole for the display is facing down. Orient the PCB so the pogo pins are facing down. Slide the notched end of the PCB through the two clips on the display holder. The circular hole on the PCB should line up with the circular hole on the display holder.
+
+   (TODO: add pictures)
+
+2. From the under side of the assembly, push the M2 x 8 mm screw upwards through the hole, then secure it with a hex nut.
+
+   (TODO: add pictures)
+
+3. TODO
 
 # Display Module: OLED
 

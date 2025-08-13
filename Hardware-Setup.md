@@ -28,7 +28,7 @@ You will also need the following tools:
 | Toothpick (or other non-ferrous tool) | For adjusting magnet positions and removing excess glue |
 | Soldering iron | For installing heat set inserts |
 | Soldering iron tip for M2 insert | For installing heat set inserts. [CNC Kitchen sells tips for various irons](https://cnckitchen.store/collections/soldering-tips-and-sets). |
-| Kapton tape | Used to protect case when installing heat set inserts |
+| Kapton tape | Used to protect the case when installing heat set inserts |
 
 The PCB cannot be soldered by hand without a hot plate or oven, so I will not include a parts list or instructions for assembling it here. See the (TODO: page on PCB assembly) page for information on the PCB.
 
@@ -41,7 +41,7 @@ To use the keyboard wirelessly, you must use a 3.7 V Lithium-ion or LiPo battery
 
 ## Flash Firmware
 
-TODO
+See [Firmware Setup](../Firmware-Setup) for instructions on flashing the bootloader and firmware.
 
 ## Numpad Assembly
 
@@ -191,8 +191,6 @@ To build the nice!view display module, you will need:
 | M2 x 8 mm screw | 1 | 8 mm length, <= 3.5 mm head diameter |
 | M2 hex nut | 2 | <= 6 mm diameter, <= 1.6 mm thickness |
 | Kapton or other insulating tape | | Needed if using a metal switch plate to prevent the PCB from shorting against it. |
-| Paint | | Optional: used to color the margins around the display |
-| CA glue (super glue) | | Used to adhere the acrylic plate to the display holder. Gel glue with a brush applicator works best. |
 
 You will also need the following tools:
 
@@ -201,18 +199,40 @@ You will also need the following tools:
 | Screwdriver | With tip compatible with your M2 screws |
 | Hex socket | Sized to match your M2 hex nuts |
 | Soldering iron or hot plate | |
+| Paint or marker | | Optional: used to color the margins around the display |
+| CA glue (super glue) | | Used to adhere the acrylic plate to the display holder. Gel glue with a brush applicator works best. |
+| Masking tape | | Optional: used to prevent paint/glue from getting on the outside surfaces of the acrylic |
+| Toothpick | | Optional: for removing excess glue |
+| Clamps with soft tips | | Optional: for holding acrylic on while the glue cures |
 
 ## 3D Printing Instructions
 
 TODO: instructions for orientation and supports when printing
 
-## Acrylic Sheet Preparation
+## Acrylic Cover Preparation
 
-TODO: instructions for getting the acrylic laser cut
+Use a laser cutter to cut the display cover out of a 1 mm thick sheet of clear acrylic. For a cleaner look, you can also laser engrave the margins around the display and paint it the same color as the case.
 
-TODO: instructions for painting the masked area on the acrylic
+TODO: link to DXF/SVG files.
 
-TODO: instructions for gluing the acrylic to the display holder
+I used [SendCutSend](https://sendcutsend.com/) to cut my parts. (TODO: pictures of SendCutSend interface and selecting the regions to cut and engrave)
+
+If you laser engraved the part and you want the margin around the display to be a different color than white, do not remove the adhesive paper backing from it yet. You can use it to prevent getting paint on the area where the display will show through. You may want to add a layer of masking tape over it as well, as using too much paint can cause it to bleed through the paper. Use paint or a marker to color in all the area that was engraved.
+
+TODO: picture of area to paint
+
+Next, glue the acrylic to the top of the display holder:
+
+1. If you did not laser engrave the margins around the display, remove the adhesive paper backing from the bottom of the acrylic. You may also want to mask the bottom to protect it from glue overflow. Cut a piece of masking tape the same size as the rectangular hole in the top of the display holder, then place it adhesive side up into the hole, place the acrylic on top, and stick the tape to the acrylic.
+
+    (TODO: picture of area to mask)
+
+2. Apply a thin layer of CA glue to the top of the display holder. The glue will spread out under pressure, so you may want to keep it towards the outside edges.
+
+    (TODO: picture of area to glue)
+
+3. Orient the acrylic engraved side down, align it with the display holder, and press it onto the glue. You may want to clamp or tape it in place until the glue cures. Remove any excess glue around the sides.
+4. Once the glue cures, you can remove the masking tape and/or adhesive paper packing from both sides of the acrylic.
 
 ## Display PCB
 

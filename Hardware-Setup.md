@@ -170,37 +170,41 @@ To build the nice!view display module, you will need:
 
 | Part | Qty. | Description |
 |------|------|-------------|
+| nice!view | 1 | [Typeractive store](https://typeractive.xyz/products/nice-view) |
 | PCB | 1 | (TODO: link to files) |
 | Display holder | 1 | 3D printed (TODO: link to file) |
 | Mounting clip | 1 | 3D printed (TODO: link to file) |
 | V-shaped clip | 1 | 3D printed (TODO: link to file) |
 | 1 mm acrylic sheet | 1 | Laser cut and engraved (TODO: link to file) |
 | Mill-Max 821-22-005-10-001101 | 1 | Strip of 5 pogo pins |
-| Molex 5051100692 | 1 | FPC connector |
+| Molex 505110-0692 | 1 | FPC connector |
+| Moled 15018-0057 | 1 | FPC cable, 102 mm length |
 | M2 x 8 mm screw | 1 | 8 mm length, <= 3.5 mm head diameter |
 | M2 hex nut | 2 | <= 6 mm diameter, <= 1.6 mm thickness |
+| Kapton or other insulating tape | | Needed if using a metal switch plate to prevent the PCB from shorting against it. |
 | Paint | | Optional: used to color the margins around the display |
 | CA glue | | Used to adhere the acrylic plate to the display holder |
 
+
 ## 3D Printing Instructions
 
-TODO
+TODO: instructions for orientation and supports when printing
 
 ## Acrylic Sheet Preparation
 
-TODO
+TODO: instructions for getting the acrylic laser cut
+
+TODO: instructions for painting the masked area on the acrylic
+
+TODO: instructions for gluing the acrylic to the display holder
 
 ## Display PCB
 
-TODO
+TODO: instructions for soldering the pogo pin strip and FPC connector
 
 ## Display Assembly
 
-TODO
-
-## Display Mounting
-
-1. Orient the display holder so the rectangular hole for the display is facing down. Orient the PCB so the pogo pins are facing down. Slide the notched end of the PCB through the two clips on the display holder. The circular hole on the PCB should line up with the circular hole on the display holder.
+1. Orient the display holder so the rectangular hole for the display is facing down. Orient the PCB so the pogo pins are facing down. Slide the notched end of the PCB through the two clips on the display holder at a slight angle so the pogo pins don't hit anything. Once it is fully inserted, you can lay it flat against the display holder. The circular hole on the PCB should line up with the circular hole on the display holder.
 
    (TODO: add pictures)
 
@@ -208,7 +212,24 @@ TODO
 
    (TODO: add pictures)
 
-3. TODO
+3. Orient the nice!view so that the display is towards the rectangular hole in the display holder. From the open end of the display holder, slide the nice!view solder pad side first into the display holder until it latches in to the pogo pins.
+
+   (TODO: add pictures)
+
+4. Orient the V-shaped clip so the small notch on the bottom is towards the center of the display holder, then wedge it into the area between the nice!view and the PCB.
+
+   (TODO: add pictures)
+
+## Display Mounting
+
+TODO
+
+## Display Disassembly
+
+Once assembled, the nice!view is held into the display module by the pogo pins and cannot easily be pulled back out the way it was inserted. To remove it:
+
+1. Remove the V-shaped clip from the end.
+2. On the side opposite where the V-shaped clip was, there is a small hole. Use a toothpick or similar tool to push the nice!view until it comes free of the pogo pins.
 
 # Display Module: OLED
 

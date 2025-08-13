@@ -148,13 +148,13 @@ You will also need the following tools:
 
 ## Encoder Mounting
 
-1. You will need access to the under side of the switch plate. Remove the case bottom, switches, and PCB if those are installed.
+1. You will need access to the underside of the switch plate. Remove the case bottom, switches, and PCB if those are installed.
 2. Place the case top and switch plate facing upwards (as if you were typing on it).
 3. Orient the encoder module so the encoder shaft is pointing up. Rotate it so the pogo pins are closer to the divider between the top two rows of the keyboard, then place it into the top-left or top-right hole in the switch plate. The pogo pins should go through the plate, while the encoder PCB should rest on the switch plate.
 
    (TODO: add pictures)
 
-4. Flip everything over so you can access the under side of the switch plate.
+4. Flip everything over so you can access the underside of the switch plate.
 5. Orient the mounting clip so the beveled side is towards you. Place it over the bottom of the encoder module. The circular hole in the center of the clip should line up with the screw threads on the encoder PCB, and the pogo pins should fit through the two rectangular holes.
 
    (TODO: add pictures)
@@ -244,27 +244,31 @@ TODO: instructions for soldering the pogo pin strip and FPC connector
 
    (TODO: add pictures)
 
-2. From the under side of the assembly, push the M2 x 8 mm screw upwards through the hole, then secure it with a hex nut.
+2. From the underside of the assembly, push the M2 x 8 mm screw upwards through the hole, then thread a hex nut onto it but don't fully tighten it yet. Allow the PCB to fall down slightly so there is a gap between the pogo pins and the underside of the display holder.
 
    (TODO: add pictures)
 
-3. Orient the nice!view so that the display is towards the rectangular hole in the display holder. From the open end of the display holder, slide the nice!view solder pad side first into the display holder until it latches in to the pogo pins.
+3. Orient the nice!view so that the display is towards the rectangular hole in the display holder. From the open end of the display holder, slide the nice!view solder pad side first into the display holder until the solder pads line up with the pogo pins.
 
    (TODO: add pictures)
 
-4. Orient the V-shaped clip so the small notch on the bottom is towards the center of the display holder, then wedge it into the area between the nice!view and the PCB.
+4. Push the PCB up so the pogo pins latch onto the nice!view, then tighten the hex nut to secure it together. You will not have access to the screw head, so you may need to hold onto the screw threads to keep it from turning while you tighten the nut.
+
+   (TODO: add pictures)
+
+5. Orient the V-shaped clip so the small notch on the bottom is towards the center of the display holder, then wedge it into the area between the nice!view and the PCB.
 
    (TODO: add pictures)
 
 ## Display Mounting
 
-1. You will need access to the under side of the switch plate. Remove the case bottom, switches, and PCB if those are installed.
+1. You will need access to the underside of the switch plate. Remove the case bottom, switches, and PCB if those are installed.
 2. Place the case top and switch plate facing upwards (as if you were typing on it).
 3. The display module can replace any pair of adjacent switches except for the ones that use stabilizers, however it will be difficult to route the cable to connect the display if it is not placed in the top-left or top-right corner, so this guide will assume you are using one of those locations. Orient the display module with the screen facing towards you, rotate it so the side with the V-shaped clip and FPC connector is close to the left/right edge of the keyboard instead of the center, and place it on to the switch plate.
 
    (TODO: add pictures)
 
-4. Flip everything over so you can access the under side of the switch plate.
+4. Flip everything over so you can access the underside of the switch plate.
 5. Orient the mounting clip so the beveled side is towards you. Rotate it so the slot in the bottom lines up with the bottoms of the pogo pins, and place it over the screw sticking out of the display module.
 
    (TODO: add pictures)
@@ -285,8 +289,10 @@ Return to step 12 of the [numpad assembly instructions](#numpad-assembly).
 
 Once assembled, the nice!view is held into the display module by the pogo pins and cannot easily be pulled back out the way it was inserted. If you need to remove it:
 
-1. Remove the V-shaped clip from the end.
-2. On the side opposite where the V-shaped clip was, there is a small hole. Use a toothpick or similar tool to push the nice!view sideways and slightly upwards until it comes free of the pogo pins.
+1. Remove the outer hex nut and mounting clip, then remove the display module from the plate.
+2. Remove the V-shaped clip from the end.
+3. Loosen the second hex nut and allow the PCB to fall down so the pogo pins aren't locked into the nice!view.
+4. On the side opposite where the V-shaped clip was, there is a small hole. Use a toothpick or similar tool to push the nice!view sideways until you can pull it the rest of the way out.
 
 # Display Module: OLED
 

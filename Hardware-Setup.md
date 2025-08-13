@@ -21,7 +21,7 @@ You will also need the following tools:
 |------|-------------|
 | J-Link debug probe | Required to flash the PCB if you did not get a bootloader flashed by the factory |
 | Tag-Connect TC2030-*-NL cable | [Select a cable](https://www.tag-connect.com/product-category/products/cables/6-pin-target) that is compatible with your debug probe. |
-| Screwdriver | With tip compatible with your M2 screws |
+| Screwdriver | With bit compatible with your M2 screws |
 | CA glue (super glue) | For attaching magnets |
 | Masking tape | For protecting the rest of the case from glue |
 | Disposable gloves | For protecting your hands from glue |
@@ -117,7 +117,7 @@ You will also need the following tools:
 
 | Tool | Description |
 |------|-------------|
-| Screwdriver | With tip compatible with your M2 screws |
+| Screwdriver | With bit compatible with your M2 screws |
 | Flush cutters | For cutting the encoder legs short |
 | Soldering iron or hot plate | Fine tip recommended if using a soldering iron |
 | Pogo pin positioning jig | 3D printed (TODO: link to file), makes using a soldering iron much easier |
@@ -196,8 +196,8 @@ You will also need the following tools:
 
 | Tool | Description |
 |------|-------------|
-| Screwdriver | With tip compatible with your M2 screws |
-| Hex socket | Sized to match your M2 hex nuts |
+| Screwdriver | With bit compatible with your M2 screws |
+| Hex socket | Sized to match your M2 hex nuts. Optional, but will make tightening the nuts much easier. |
 | Soldering iron or hot plate | |
 | Paint or marker | | Optional: used to color the margins around the display |
 | CA glue (super glue) | | Used to adhere the acrylic plate to the display holder. Gel glue with a brush applicator works best. |

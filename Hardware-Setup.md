@@ -12,7 +12,7 @@ To build a Marten Numpad, you will need the following hardware:
 | M2 heat set insert | 6 | ~3.6 mm diameter, 3 mm thick. I used [these from CNC Kitchen](https://cnckitchen.store/products/heat-set-insert-m2-x-3-100-pieces). |
 | M2 x 4 mm screw | 6 | 4 mm length, <= 3.5 mm head diameter |
 | 1/4" x 1/8" x 1/16" magnet | 10 | Rectangular neodymium magnets |
-| 6 mm bumpon | 4 | |
+| 6 mm bumpon | 4 | e.g. 3M SJ5382 |
 | Li-ion or LiPo battery | 1 | Optional: see battery notes below |
 
 You will also need the following tools:
@@ -81,9 +81,11 @@ TODO: add a diagram with top/bottom/left/right/front/back indicators and use tho
 
    (TODO: add pictures)
 
-13. If using a battery, attach it to the PCB.
+13. If using a display module, open the latch on the FPC connector marked "display", then place the free end of FPC cable into the connector with the metal contact side towards the PCB. Close the latch.
 
-14. Put the case top and bottom together. Make sure the battery sits in the battery compartment at the back of the case bottom.
+14. If using a battery, attach it to the PCB using one of the two connectors marked "battery".
+
+15. Put the case top and bottom together. Make sure the battery sits in the battery compartment at the back of the case bottom.
 
    (TODO: add pictures)
 
@@ -185,7 +187,6 @@ To build the nice!view display module, you will need:
 | Paint | | Optional: used to color the margins around the display |
 | CA glue | | Used to adhere the acrylic plate to the display holder |
 
-
 ## 3D Printing Instructions
 
 TODO: instructions for orientation and supports when printing
@@ -222,14 +223,33 @@ TODO: instructions for soldering the pogo pin strip and FPC connector
 
 ## Display Mounting
 
-TODO
+1. You will need access to the under side of the switch plate. Remove the case bottom, switches, and PCB if those are installed.
+2. Place the case top and switch plate facing upwards (as if you were typing on it).
+3. The display module can replace any pair of adjacent switches except for the ones that use stabilizers, however it will be difficult to route the cable to connect the display if it is not placed in the top-left or top-right corner, so this guide will assume you are using one of those locations. Orient the display module with the screen facing towards you, rotate it so the side with the V-shaped clip and FPC connector is close to the left/right edge of the keyboard instead of the center, and place it on to the switch plate.
+
+   (TODO: add pictures)
+
+4. Flip everything over so you can access the under side of the switch plate.
+5. Orient the mounting clip so the beveled side is towards you. Rotate it so the slot in the bottom lines up with the bottoms of the pogo pins, and place it over the screw sticking out of the display module.
+
+   (TODO: add pictures)
+
+6. Align the mounting clip so it slots into the switch plate. The display module and mounting clip should no longer be able to move horizontally or vertically.
+7. Secure the mounting clip to the screw with a hex nut.
+
+   (TODO: add pictures)
+
+8. Open the latch on the FPC connector.
+9. Place one end of the FPC cable into the connector with the metal contact side towards the PCB. Close the latch. Leave the other end off to the side. You will connect this to the main PCB after installing the switches.
+
+   (TODO: add pictures)
 
 ## Display Disassembly
 
 Once assembled, the nice!view is held into the display module by the pogo pins and cannot easily be pulled back out the way it was inserted. To remove it:
 
 1. Remove the V-shaped clip from the end.
-2. On the side opposite where the V-shaped clip was, there is a small hole. Use a toothpick or similar tool to push the nice!view until it comes free of the pogo pins.
+2. On the side opposite where the V-shaped clip was, there is a small hole. Use a toothpick or similar tool to push the nice!view sideways and slightly upwards until it comes free of the pogo pins.
 
 # Display Module: OLED
 

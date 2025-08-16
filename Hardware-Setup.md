@@ -7,8 +7,10 @@ To build a Marten Numpad, you will need the following hardware:
 | Assembled PCB | 1 | (TODO: link to files and ordering info) |
 | MX switch | 18-22 | |
 | Plate | 1 | ~1.5 mm thick (TODO: link to file and ordering info) |
-| Case top | 1 | 3D printed (TODO: link to file) |
-| Case bottom | 1 | 3D printed (TODO: link to file) |
+| Case top | 1 | 3D printed |
+| Case bottom | 1 | 3D printed |
+| Power button | 1 | 3D printed |
+| Battery tray insert | 1 | Optional: 3D printed |
 | M2 heat set insert | 6 | ~3.6 mm diameter, 3 mm thick. I used [these from CNC Kitchen](https://cnckitchen.store/products/heat-set-insert-m2-x-3-100-pieces). |
 | M2 x 4 mm screw | 6 | 4 mm length, <= 3.5 mm head diameter |
 | 1/4" x 1/8" x 1/16" magnet | 10 | Rectangular neodymium magnets |
@@ -29,6 +31,7 @@ You will also need the following tools:
 | Soldering iron | For installing heat set inserts |
 | Soldering iron tip for M2 insert | For installing heat set inserts. [CNC Kitchen sells tips for various irons](https://cnckitchen.store/collections/soldering-tips-and-sets). |
 | Kapton tape | Used to protect the case when installing heat set inserts |
+| Double-sided tape | Optional: for holding in the battery tray insert |
 
 The PCB cannot be soldered by hand without a hot plate or oven, so I will not include a parts list or instructions for assembling it here. See the (TODO: page on PCB assembly) page for information on the PCB.
 
@@ -41,7 +44,43 @@ To use the keyboard wirelessly, you must use a 3.7 V Lithium-ion or LiPo battery
 
 ## Flash Firmware
 
-See [Firmware Setup](../Firmware-Setup) for instructions on flashing the bootloader and firmware.
+See [Firmware Setup](../Firmware-Setup) for instructions on flashing the bootloader and firmware. (This can still be done once the numpad is assembled, but you won't easily be able to use a Tag-Connect retaining clip.)
+
+## Numpad 3D Printing Instructions
+
+### Case Top
+
+Print in any material with the top side down. No supports are necessary.
+
+TODO: link to file
+
+TODO: picture of print orientation
+
+### Case Bottom
+
+Print in any material with the bottom side down. No supports are necessary.
+
+TODO: link to file
+
+TODO: picture of print orientation
+
+### Power Button
+
+Print in a somewhat flexible material (PLA, PETG, etc.) with the side with the tab down. Depending on your printer's capabilities, you may need a brim and/or supports for the screw holes.
+
+TODO: link to file
+
+TODO: picture of print orientation
+
+### Battery Tray Insert
+
+If you are using a Nintendo Switch battery, the battery will be able to slide around in the battery tray. You can add this piece to hold it in place.
+
+For best results, print in a soft material such as TPU to dampen the noise of the battery and insert moving around (or use an adhesive to hold things in place). Print with the bottom side down.
+
+TODO: link to file
+
+TODO: picture of print orientation
 
 ## Numpad Assembly
 
@@ -78,19 +117,23 @@ TODO: add a diagram with top/bottom/left/right/front/back indicators and use tho
 
 11. Attach the four bumpons to the circular indents on the bottom of the case bottom.
 
+    (TODO: add pictures)
+
+12. If you are using the battery tray insert, place this into the battery tray at the back of the case bottom. You can use double-sided tape between the case and insert to hold it in place.
+
+    (TODO: add pictures)
+
+13. If you want to add an [encoder](#encoder-module) or [display](#display-module-niceview), pause here and attach the module(s) to the plate before continuing.
+
+14. Place the PCB below the plate and insert MX switches through the plate and into the PCB. Support the hot swap sockets from below with your hand while doing this.
+
    (TODO: add pictures)
 
-12. If you want to add an [encoder](#encoder-module) or [display](#display-module-niceview), pause here and attach the module(s) to the plate before continuing.
+15. If using a display module, open the latch on the FPC connector marked "display", then place the free end of FPC cable into the connector with the metal contact side towards the PCB. Close the latch.
 
-13. Place the PCB below the plate and insert MX switches through the plate and into the PCB. Support the hot swap sockets from below with your hand while doing this.
+16. If using a battery, attach it to the PCB using one of the two connectors marked "battery".
 
-   (TODO: add pictures)
-
-14. If using a display module, open the latch on the FPC connector marked "display", then place the free end of FPC cable into the connector with the metal contact side towards the PCB. Close the latch.
-
-15. If using a battery, attach it to the PCB using one of the two connectors marked "battery".
-
-16. Put the case top and bottom together. Make sure the battery sits in the battery compartment at the back of the case bottom.
+17. Put the case top and bottom together. Make sure the battery sits in the battery tray at the back of the case bottom.
 
    (TODO: add pictures)
 
@@ -205,7 +248,7 @@ You will also need the following tools:
 | Toothpick | | Optional: for removing excess glue |
 | Clamps with soft tips | | Optional: for holding acrylic on while the glue cures |
 
-## 3D Printing Instructions
+## Display 3D Printing Instructions
 
 TODO: instructions for orientation and supports when printing
 

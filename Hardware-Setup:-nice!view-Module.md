@@ -115,6 +115,8 @@ Next, glue the acrylic to the top of the display holder:
 
 # Mounting the Display Module
 
+Complete steps 1-13 of the [numpad assembly instructions](https://github.com/joelspadin/marten_numpad/wiki/Hardware-Setup#numpad-assembly) first.
+
 1. You will need access to the bottom of the switch plate. Remove the case bottom, switches, and PCB if those are installed.
 2. Place the case top and switch plate facing upwards (as if you were typing on it).
 3. The display module can replace any pair of adjacent switches except for the ones that use stabilizers, however it will be difficult to route the cable to connect the display if it is not placed in the top-left or top-right corner, so this guide will assume you are using one of those locations. Orient the display module with the screen facing towards you, rotate it so the side with the V-shaped clip and FPC connector is close to the left/right edge of the keyboard instead of the center, and place it on to the switch plate.
@@ -136,7 +138,7 @@ Next, glue the acrylic to the top of the display holder:
 
    (TODO: add pictures)
 
-Return to step 12 of the [numpad assembly instructions](https://github.com/joelspadin/marten_numpad/wiki/Hardware-Setup#numpad-assembly).
+Return to step 14 of the [numpad assembly instructions](https://github.com/joelspadin/marten_numpad/wiki/Hardware-Setup#numpad-assembly).
 
 # Disassembly
 

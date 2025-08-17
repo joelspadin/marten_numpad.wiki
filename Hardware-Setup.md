@@ -5,7 +5,8 @@ To build a Marten Numpad, you will need the following hardware:
 | Part | Qty. | Description |
 |------|------|-------------|
 | Assembled PCB | 1 | (TODO: link to files and ordering info) |
-| MX switch | 18-22 | |
+| MX switch | 17-22 | Number of switches required depends on the layout you choose |
+| 2U MX stabilizer | 2-3 | Only two stabilizers are required if using both 0 and 00 keys |
 | Plate | 1 | ~1.5 mm thick (TODO: link to file and ordering info) |
 | Case top | 1 | 3D printed |
 | Case bottom | 1 | 3D printed |
@@ -50,7 +51,7 @@ To use the keyboard wirelessly, you must use a 3.7 V Lithium-ion or LiPo battery
 
 See [Firmware Setup](../Firmware-Setup) for instructions on flashing the bootloader and firmware. (This can still be done once the numpad is assembled.)
 
-## Numpad 3D Printing Instructions
+## Numpad 3D Printing
 
 ### Case Top
 
@@ -88,7 +89,7 @@ TODO: picture of print orientation
 
 ## Numpad Assembly
 
-TODO: add a diagram with top/bottom/left/right/front/back indicators and use those terms throughout the instructions.
+TODO: add a diagram with top/bottom/NSEW indicators and use those terms throughout the instructions.
 
 1. Place two heat set inserts into the holes on the case bottom and use the soldering iron set to low heat to press them in. Stop when they are flush with the plastic.
 
@@ -166,10 +167,10 @@ You will also need the following tools:
 |------|-------------|
 | Screwdriver | With bit compatible with your M2 screws |
 | Flush cutters | For cutting the encoder legs short |
-| Soldering iron or hot plate | Fine tip recommended if using a soldering iron |
+| Soldering iron, hot plate, or reflow oven | Fine tip recommended. A Soldering iron is required for one component. |
 | Pogo pin positioning jig | 3D printed, makes using a soldering iron much easier |
 
-## Encoder 3D Printing Instructions
+## Encoder 3D Printing
 
 ### Encoder Top Cover
 
@@ -195,39 +196,64 @@ TODO: link to file
 
 TODO: picture of print orientation
 
-## Encoder Assembly
+## Encoder PCB Assembly
+
+If you choose to use a PCB assembly service, have them only assemble the bottom side. The top side requires modifying the encoder before soldering it. Jump to [Encoder Soldering](#encoder-soldering).
+
+If you have a hot plate or reflow oven, start from [Hot Plate or Reflow Oven](#hot-plate-or-reflow-oven).
+
+If you are using only a soldering iron, start from [Hand Soldering](#hand-soldering).
+
+### Hot Plate or Reflow Oven
+
+1. Paste all the bottom side pads.
+2. Place the Würth threaded spacer and (optional) ESD protection diodes in the center.
+3. Place the two pairs of pogo pins on the sides.
+4. Solder the PCB.
+
+Jump to [Encoder Soldering](#encoder-soldering).
+
+### Hand Soldering
 
 1. Solder the Würth threaded spacer and (optional) ESD protection diodes to the PCB.
 
    (TODO: add pictures)
 
 2. Wait for the PCB to cool.
-3. Place the pogo pins onto the PCB, then place the positioning jig over top and secure it with an M2 screw.
+3. Place the two pairs of pogo pins onto the PCB, then place the positioning jig over top and secure it with an M2 screw.
 
    (TODO: add pictures)
 
 4. Solder the two exposed pogo pin pads.
 5. Unscrew and remove the jig.
-6. Solder the remaining two pads.
-7. Place the EC11 encoder onto the top of the PCB and note how far each of the pin legs extends past the bottom of the PCB.
-8. Remove the encoder and cut each of the pin legs short enough that they do not extend past the bottom of the PCB. **Do not cut the two large mounting pins!**
+6. Solder the remaining two pogo pin pads.
+
+Continue to [Encoder Soldering](#encoder-soldering).
+
+### Encoder Soldering
+
+1. Place the EC11 encoder onto the top of the PCB and note how far each of the five, smaller pin legs extend past the bottom of the PCB.
+2. Remove the encoder and cut each of the pins short enough that they do not extend past the bottom of the PCB. **Do not cut the two large mounting pins!**
 
    (TODO: add pictures)
 
-9. Solder the encoder to the top of the PCB. Use the top side pads when soldering the five signal pins so the bottom side of the PCB remains flat.
-10. If using a metal switch plate, cover the bottom side pads of the five signal pins with tape.
+3. Solder the encoder to the top of the PCB. Use the top side pads when soldering the five signal pins so the bottom side of the PCB remains flat. You can solder on either side of the mounting pins.
+4. If using a metal switch plate, cover the bottom side pads of the five signal pins with Kapton tape.
 
    (TODO: add pictures)
 
 ## Encoder Mounting
 
-1. You will need access to the underside of the switch plate. Remove the case bottom, switches, and PCB if those are installed.
+1. You will need access to the bottom of the switch plate. Remove the case bottom, switches, and PCB if those are installed.
 2. Place the case top and switch plate facing upwards (as if you were typing on it).
-3. Orient the encoder module so the encoder shaft is pointing up. Rotate it so the pogo pins are closer to the divider between the top two rows of the keyboard, then place it into the top-left or top-right hole in the switch plate. The pogo pins should go through the plate, while the encoder PCB should rest on the switch plate.
 
    (TODO: add pictures)
 
-4. Flip everything over so you can access the underside of the switch plate.
+3. Orient the encoder module so the encoder shaft is pointing up. Rotate it so the pogo pins are facing the South side of the keyboard, then place it into the top-left or top-right hole in the switch plate. The pogo pins should go through the plate, while the encoder PCB should rest on the switch plate.
+
+   (TODO: add pictures)
+
+4. Flip everything over so you can access the bottom of the switch plate.
 5. Orient the mounting clip so the beveled side is towards you. Place it over the bottom of the encoder module. The circular hole in the center of the clip should line up with the screw threads on the encoder PCB, and the pogo pins should fit through the two rectangular holes.
 
    (TODO: add pictures)
@@ -238,7 +264,7 @@ TODO: picture of print orientation
    (TODO: add pictures)
 
 8. Flip everything back over to access the top side.
-9. Orient the top cover so the flat side is towards you. Place it over the encoder shaft and rotate it so it is flush with the three walls of the case (one side is slightly shorter so it won't interfere with key caps). Press it down until the top is flush with the top of the case.
+9. Orient the top cover so the flat side is facing up. Place it over the encoder shaft and rotate it so it is flush with the three walls of the case (one side is slightly shorter so it won't interfere with the adjacent key cap). Press it down until the top is flush with the top of the case.
 
    (TODO: add pictures)
 
@@ -271,14 +297,14 @@ You will also need the following tools:
 |------|-------------|
 | Screwdriver | With bit compatible with your M2 screws |
 | Hex socket | Sized to match your M2 hex nuts. Optional, but will make tightening the nuts much easier. |
-| Soldering iron or hot plate | |
+| Soldering iron, hot plate, or reflow oven | |
 | Paint or marker | | Optional: used to color the margins around the display |
 | CA glue (super glue) or epoxy | | Used to adhere the acrylic plate to the display holder. Gel glue with a brush applicator works well. |
 | Masking tape | | Optional: used to prevent paint/glue from getting on the outside surfaces of the acrylic |
 | Toothpick | | Optional: for removing excess glue |
 | Clamps with soft tips | | Optional: for holding acrylic on while the glue cures |
 
-## Display 3D Printing Instructions
+## Display 3D Printing
 
 ### Display Holder
 
@@ -310,7 +336,7 @@ Use a laser cutter to cut the display cover out of a 1 mm thick sheet of clear a
 
 TODO: link to DXF/SVG files.
 
-I used [SendCutSend](https://sendcutsend.com/) to cut my parts. (TODO: pictures of SendCutSend interface and selecting the regions to cut and engrave)
+I used [Ponoko](https://www.ponoko.com/) to cut my parts. (TODO: pictures of Ponoko interface and selecting the regions to cut and engrave)
 
 If you laser engraved the part and you want the margin around the display to be a different color than white, do not remove the adhesive paper backing from it yet. You can use it to prevent getting paint on the area where the display will show through. You may want to add a layer of masking tape over it as well, as using too much paint can cause it to bleed through the paper. Use paint or a marker to color in all the area that was engraved.
 
@@ -329,11 +355,17 @@ Next, glue the acrylic to the top of the display holder:
 3. Orient the acrylic engraved side down, align it with the display holder, and press it onto the glue. You may want to clamp or tape it in place until the glue cures. Remove any excess glue around the sides.
 4. Once the glue cures, you can remove the masking tape and/or adhesive paper packing from both sides of the acrylic.
 
-## Display PCB
+## Display PCB Assembly
 
-TODO: instructions for soldering the pogo pin strip and FPC connector
+1. Place the pogo pin strip on the top side of the PCB, then solder it from the bottom. Try to make sure it is centered in the holes in the PCB and at a right angle to the PCB. (Positioning this correctly may be easier with paste and a reflow oven.)
 
-## Display Assembly
+   (TODO: add pictures)
+
+2. Solder the FPC connector to the bottom side of the PCB.
+
+   (TODO: add pictures)
+
+## Display Module Assembly
 
 1. Orient the display holder so the rectangular hole for the display is facing down. Orient the PCB so the pogo pins are facing down. Slide the notched end of the PCB through the two clips on the display holder at a slight angle so the pogo pins don't hit anything. Once it is fully inserted, you can lay it flat against the display holder. The circular hole on the PCB should line up with the circular hole on the display holder.
 

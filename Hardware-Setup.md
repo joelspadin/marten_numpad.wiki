@@ -1,5 +1,7 @@
 # Numpad
 
+TODO: split this into separate pages for numpad, encoder, and each type of display. It's getting way too long.
+
 To build a Marten Numpad, you will need the following hardware:
 
 | Part | Qty. | Description |

@@ -115,7 +115,7 @@ Next, glue the acrylic to the top of the display holder:
 
 # Mounting the Display Module
 
-Complete steps 1-13 of the [numpad assembly instructions](https://github.com/joelspadin/marten_numpad/wiki/Hardware-Setup#numpad-assembly) first.
+Complete steps 1-13 of the [numpad assembly instructions](https://github.com/joelspadin/marten_numpad/wiki/Hardware-Setup#assembly) first.
 
 1. You will need access to the bottom of the switch plate. Remove the case bottom, switches, and PCB if those are installed.
 2. Place the case top and switch plate facing upwards (as if you were typing on it).
@@ -138,7 +138,7 @@ Complete steps 1-13 of the [numpad assembly instructions](https://github.com/joe
 
    (TODO: add pictures)
 
-Return to step 14 of the [numpad assembly instructions](https://github.com/joelspadin/marten_numpad/wiki/Hardware-Setup#numpad-assembly).
+Return to step 14 of the [numpad assembly instructions](https://github.com/joelspadin/marten_numpad/wiki/Hardware-Setup#assembly).
 
 # Disassembly
 

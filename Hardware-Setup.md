@@ -35,7 +35,11 @@ You will also need the following tools:
 
 The PCB cannot be soldered by hand without a hot plate or oven, so I will not include a parts list or instructions for assembling it here. See the (TODO: page on PCB assembly) page for information on the PCB.
 
-To use the keyboard wirelessly, you must use a 3.7 V Lithium-ion or LiPo battery. There are two connectors on the PCB for different types of batteries:
+### Battery Selection
+
+To use the keyboard wirelessly, you must use a 3.7 V Lithium-ion or LiPo battery. There are two connectors on the PCB for different types of batteries. 
+
+**⚠️ Do not use both connectors at the same time! ⚠️**
 
 - The bottom connector fits a Nintendo Switch Joy-Con battery.
     - Note: the Switch 2 uses a different battery which is *not* compatible.
@@ -44,13 +48,13 @@ To use the keyboard wirelessly, you must use a 3.7 V Lithium-ion or LiPo battery
 
 ## Flash Firmware
 
-See [Firmware Setup](../Firmware-Setup) for instructions on flashing the bootloader and firmware. (This can still be done once the numpad is assembled, but you won't easily be able to use a Tag-Connect retaining clip.)
+See [Firmware Setup](../Firmware-Setup) for instructions on flashing the bootloader and firmware. (This can still be done once the numpad is assembled.)
 
 ## Numpad 3D Printing Instructions
 
 ### Case Top
 
-Print in any material with the top side down. No supports are necessary.
+Print in any rigid material with the top side down.
 
 TODO: link to file
 
@@ -58,7 +62,7 @@ TODO: picture of print orientation
 
 ### Case Bottom
 
-Print in any material with the bottom side down. No supports are necessary.
+Print in any rigid material with the bottom side down. No supports are necessary.
 
 TODO: link to file
 
@@ -86,7 +90,7 @@ TODO: picture of print orientation
 
 TODO: add a diagram with top/bottom/left/right/front/back indicators and use those terms throughout the instructions.
 
-1. Place two heat set inserts into the holes on the case bottom and use the soldering iron set to low heat to press them in. Stop when they are flush with or slightly below the plastic.
+1. Place two heat set inserts into the holes on the case bottom and use the soldering iron set to low heat to press them in. Stop when they are flush with the plastic.
 
    (TODO: add pictures)
 
@@ -94,7 +98,7 @@ TODO: add a diagram with top/bottom/left/right/front/back indicators and use tho
 
    (TODO: add pictures)
 
-3. Place four heat set inserts into the holes on the case top and use the soldering iron set to low heat to press them in. Stop when they are flush with or slightly below the plastic.
+3. Place four heat set inserts into the holes on the case top and use the soldering iron set to low heat to press them in. Stop when they are flush with the plastic.
 
    (TODO: add pictures)
 
@@ -146,8 +150,8 @@ For a higher quality feel (and slightly taller knob), you can build your own mod
 | Part | Qty. | Description |
 |------|------|-------------|
 | PCB | 1 | (TODO: link to files) |
-| Top cover | 1 | 3D printed (TODO: link to file) |
-| Mounting clip | 1 | 3D printed (TODO: link to file) |
+| Top cover | 1 | 3D printed |
+| Mounting clip | 1 | 3D printed |
 | EC11 encoder | 1 | Bourns PEC11L-4115F-S0020 is the best part I've found for this. |
 | Encoder knob | 1 | [GMMK Pro knobs](https://www.gloriousgaming.com/products/gmmk-pro-keyboard-rotary-knob) work well with the above encoder |
 | Würth 9774005243R | 1 | PCB mount threaded spacer |
@@ -163,7 +167,33 @@ You will also need the following tools:
 | Screwdriver | With bit compatible with your M2 screws |
 | Flush cutters | For cutting the encoder legs short |
 | Soldering iron or hot plate | Fine tip recommended if using a soldering iron |
-| Pogo pin positioning jig | 3D printed (TODO: link to file), makes using a soldering iron much easier |
+| Pogo pin positioning jig | 3D printed, makes using a soldering iron much easier |
+
+## Encoder 3D Printing Instructions
+
+### Encoder Top Cover
+
+Print in any material with the top side down.
+
+TODO: link to file
+
+TODO: picture of print orientation
+
+### Encoder Mounting Clip
+
+Print in any rigid material with the bottom side down.
+
+TODO: link to file
+
+TODO: picture of print orientation
+
+### Encoder Soldering Jig 
+
+Print in any rigid material with the bottom side down. Materials that can withstand higher temperatures (PETG, etc.) are recommended.
+
+TODO: link to file
+
+TODO: picture of print orientation
 
 ## Encoder Assembly
 
@@ -250,7 +280,29 @@ You will also need the following tools:
 
 ## Display 3D Printing Instructions
 
-TODO: instructions for orientation and supports when printing
+### Display Holder
+
+Print in any rigid material with the top side down. There are two bridge sections which need supports. For best results, use a 0.1 mm layer height.
+
+TODO: link to file
+
+TODO: picture of print orientation and supports
+
+### Display Mount
+
+Print in any rigid material with the bottom side down.
+
+TODO: link to file
+
+TODO: picture of print orientation and supports
+
+### V-shaped clip
+
+Print in a somewhat flexible material (PLA, PETG, etc.) with the side with the tab facing down. Depending on your printer's capabilities, you may need a brim.
+
+TODO: link to file
+
+TODO: picture of print orientation and supports
 
 ## Acrylic Cover Preparation
 

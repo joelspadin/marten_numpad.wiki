@@ -96,7 +96,7 @@ Continue to [Encoder Soldering](#encoder-soldering).
 
    (TODO: add pictures)
 
-## Mounting the Encoder
+# Mounting the Encoder
 
 1. You will need access to the bottom of the switch plate. Remove the case bottom, switches, and PCB if those are installed.
 2. Place the case top and switch plate facing upwards (as if you were typing on it).

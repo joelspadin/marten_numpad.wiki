@@ -58,7 +58,7 @@ If you have a hot plate or reflow oven, start from [Hot Plate or Reflow Oven](#h
 
 If you are using only a soldering iron, start from [Hand Soldering](#hand-soldering).
 
-### Hot Plate or Reflow Oven
+## Hot Plate or Reflow Oven
 
 1. Paste all the bottom side pads.
 2. Place the Würth threaded spacer and (optional) ESD protection diodes in the center.

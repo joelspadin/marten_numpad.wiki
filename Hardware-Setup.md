@@ -34,13 +34,27 @@ You will also need the following tools:
 
 The PCB cannot be soldered by hand without a hot plate or oven. Using a PCB assembly service is recommended. See the (TODO: page on PCB assembly) page for information on the PCB.
 
-Marten Numpad supports up to two [SKYLOONG keyboard knobs](https://skyloongtech.com/skyloong-keyboard-knobs/), one in each of the top-left and top-right corners. For a higher quality feel (and slightly taller knob), you can build your own [encoder module](https://github.com/joelspadin/marten_numpad/wiki/Hardware-Setup:-Encoder-Module) that uses an EC11 encoder. 
+# Peripherals
 
-TODO: image of knob positions.
+Marten Numpad supports optional peripheral modules. Each peripheral requires extra hardware and tools that are listed on their respective pages.
 
-Marten Numpad also supports a display. Currently, only a [nice!view module](https://github.com/joelspadin/marten_numpad/wiki/Hardware-Setup:-nice!view-Module) has been tested, but the hardware is capable of using an OLED or any other peripheral that uses 3.3 V power and up to three signal pins.
+## Encoder Knobs
 
-TODO: image of display positions.
+You can use up to two [SKYLOONG keyboard knobs](https://skyloongtech.com/skyloong-keyboard-knobs/), one in each of the top-left and top-right corners. For a higher quality feel (and slightly taller knob), you can build your own [encoder module](https://github.com/joelspadin/marten_numpad/wiki/Hardware-Setup:-Encoder-Module) that uses an EC11 encoder. 
+
+TODO: image of knob positions
+
+## Display
+
+Currently, only a [nice!view module](https://github.com/joelspadin/marten_numpad/wiki/Hardware-Setup:-nice!view-Module) has been tested, but the hardware supports using an OLED.
+
+TODO: image of display positions
+
+## Custom Peripheral
+
+The display connector provides 3.3V power, ground, and three GPIO pins. You can use this to add your own custom hardware instead of a display.
+
+TODO: create a page with more details
 
 # Battery Selection
 

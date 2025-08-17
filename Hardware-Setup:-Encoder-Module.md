@@ -98,6 +98,8 @@ Continue to [Encoder Soldering](#encoder-soldering).
 
 # Mounting the Encoder
 
+Complete steps 1-13 of the [numpad assembly instructions](https://github.com/joelspadin/marten_numpad/wiki/Hardware-Setup#numpad-assembly) first.
+
 1. You will need access to the bottom of the switch plate. Remove the case bottom, switches, and PCB if those are installed.
 2. Place the case top and switch plate facing upwards (as if you were typing on it).
 
@@ -124,4 +126,4 @@ Continue to [Encoder Soldering](#encoder-soldering).
 
 10. Press the knob onto the encoder shaft. If using a knob with a set screw, rotate the set screw to align with the flat side of the encoder shaft and tighten it.
 
-Return to step 12 of the [numpad assembly instructions](https://github.com/joelspadin/marten_numpad/wiki/Hardware-Setup#numpad-assembly).
+Return to step 14 of the [numpad assembly instructions](https://github.com/joelspadin/marten_numpad/wiki/Hardware-Setup#numpad-assembly).

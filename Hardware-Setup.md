@@ -24,7 +24,7 @@ You will also need the following tools:
 | J-Link debug probe | Required to flash the PCB if you did not get a bootloader flashed by the factory |
 | Tag-Connect TC2030-*-NL cable | [Select a cable](https://www.tag-connect.com/product-category/products/cables/6-pin-target) that is compatible with your debug probe. |
 | Screwdriver | With bit compatible with your M2 screws |
-| CA glue (super glue) | For attaching magnets |
+| CA glue (super glue) or epoxy | For attaching magnets |
 | Masking tape | For protecting the rest of the case from glue |
 | Disposable gloves | For protecting your hands from glue |
 | Toothpick (or other non-ferrous tool) | For adjusting magnet positions and removing excess glue |
@@ -273,7 +273,7 @@ You will also need the following tools:
 | Hex socket | Sized to match your M2 hex nuts. Optional, but will make tightening the nuts much easier. |
 | Soldering iron or hot plate | |
 | Paint or marker | | Optional: used to color the margins around the display |
-| CA glue (super glue) | | Used to adhere the acrylic plate to the display holder. Gel glue with a brush applicator works best. |
+| CA glue (super glue) or epoxy | | Used to adhere the acrylic plate to the display holder. Gel glue with a brush applicator works well. |
 | Masking tape | | Optional: used to prevent paint/glue from getting on the outside surfaces of the acrylic |
 | Toothpick | | Optional: for removing excess glue |
 | Clamps with soft tips | | Optional: for holding acrylic on while the glue cures |
@@ -322,7 +322,7 @@ Next, glue the acrylic to the top of the display holder:
 
     (TODO: picture of area to mask)
 
-2. Apply a thin layer of CA glue to the top of the display holder. The glue will spread out under pressure, so you may want to keep it towards the outside edges.
+2. Apply a thin layer of glue/epoxy to the top of the display holder. It will spread out under pressure, so you may want to keep it towards the outside edges.
 
     (TODO: picture of area to glue)
 

@@ -4,10 +4,10 @@ To build the nice!view display module, you will need:
 |------|------|-------------|
 | nice!view | 1 | [Typeractive store](https://typeractive.xyz/products/nice-view) |
 | PCB | 1 | (TODO: link to files) |
-| Display holder | 1 | 3D printed (TODO: link to file) |
-| Mounting clip | 1 | 3D printed (TODO: link to file) |
-| V-shaped clip | 1 | 3D printed (TODO: link to file) |
-| 1 mm acrylic sheet | 1 | Laser cut and engraved (TODO: link to file) |
+| Display holder | 1 | 3D printed |
+| Mounting clip | 1 | 3D printed |
+| V-shaped clip | 1 | 3D printed |
+| 1 mm acrylic sheet | 1 | Laser cut and engraved |
 | Mill-Max 821-22-005-10-001101 | 1 | Strip of 5 pogo pins |
 | Molex 505110-0692 | 1 | FPC connector |
 | Moled 15018-0057 | 1 | FPC cable, 102 mm length |

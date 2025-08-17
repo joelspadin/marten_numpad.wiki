@@ -38,7 +38,7 @@ The PCB cannot be soldered by hand without a hot plate or oven. Using a PCB asse
 
 Marten Numpad supports optional peripheral modules. Each peripheral requires extra hardware and tools that are listed on their respective pages.
 
-## Encoder Knobs
+## Knobs
 
 You can use up to two [SKYLOONG keyboard knobs](https://skyloongtech.com/skyloong-keyboard-knobs/), one in each of the top-left and top-right corners. For a higher quality feel (and slightly taller knob), you can build your own [encoder module](https://github.com/joelspadin/marten_numpad/wiki/Hardware-Setup:-Encoder-Module) that uses an EC11 encoder. 
 

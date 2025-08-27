@@ -22,7 +22,7 @@ You will also need the following tools:
 | Screwdriver | With bit compatible with your M2 screws |
 | Hex socket | Sized to match your M2 hex nuts |
 | Soldering iron, hot plate, or reflow oven | |
-| Paint or marker | Optional: used to color the margins around the display |
+| Paint | Optional: used to color the margins around the display |
 | CA glue (super glue) or epoxy | Used to adhere the acrylic plate to the display holder. Gel glue with a brush applicator works well. |
 | Masking tape | Optional: used to prevent paint/glue from getting on the outside surfaces of the acrylic |
 | Toothpick | Optional: for removing excess glue |
@@ -37,6 +37,8 @@ Print in any rigid material with the top side down. There are two bridge section
 TODO: link to file
 
 TODO: picture of print orientation and supports
+
+Supports near the slot for a screw may be difficult to remove. Using a screwdriver with a bit smaller than the slot, pushing from the top of the slot will help to separate the support material inside the slot.
 
 ## Display Mount
 
@@ -64,7 +66,7 @@ I used [Ponoko](https://www.ponoko.com/) to cut my parts. Use the .svg file and 
 
 <img height="500" alt="image" src="https://github.com/user-attachments/assets/cfde39d6-eb22-433d-9c7e-2f70dca53432" />
 
-If you laser engraved the part and you want the margin around the display to be a different color than white, use paint or a marker to color in all the area that was engraved. You may want to add an additional layer of masking tape over the unengraved area, as paint may bleed through the adhesive backing paper.
+If you laser engraved the part and you want the margin around the display to be a different color than white, paint the area that was engraved. You may want to add an additional layer of masking tape over the unengraved area, as paint may bleed through the adhesive backing paper.
 
 TODO: picture of area to paint
 
@@ -79,7 +81,7 @@ Next, glue the acrylic to the top of the display holder:
     (TODO: picture of area to glue)
 
 3. Orient the acrylic engraved side down, align it with the display holder, and press it onto the glue. You may want to clamp or tape it in place until the glue cures. Remove any excess glue around the sides.
-4. Once the glue cures, you can remove the masking tape and/or adhesive paper packing from both sides of the acrylic.
+4. Once the glue cures, you can remove the masking tape and/or adhesive paper packing from both sides of the acrylic. Peeling the paper on the inside may be difficult, but I was able to do it by using a toothpick and starting at a corner.
 
 # PCB Assembly
 
@@ -93,23 +95,27 @@ Next, glue the acrylic to the top of the display holder:
 
 # Display Module Assembly
 
-1. Orient the display holder so the rectangular hole for the display is facing down. Orient the PCB so the pogo pins are facing down. Slide the notched end of the PCB through the two clips on the display holder at a slight angle so the pogo pins don't hit anything. Once it is fully inserted, you can lay it flat against the display holder. The circular hole on the PCB should line up with the circular hole on the display holder.
+1. Slide an M2 x 8 mm screw through the slot in the bottom of the display holder, with the screw head on the inside of the display holder. Pull it down into the circular recess.
 
    (TODO: add pictures)
 
-2. From the underside of the assembly, push the M2 x 8 mm screw upwards through the hole, then thread a hex nut onto it but don't fully tighten it yet. Allow the PCB to fall down slightly so there is a gap between the pogo pins and the underside of the display holder.
+2. Orient the PCB so the pogo pins are facing up. Slide the notched end of the PCB through the two clips on the display holder at a slight angle so the pogo pins don't hit anything. Once it is fully inserted, lay it flat against the display holder, making sure the screw fits through the hole in the PCB.
 
    (TODO: add pictures)
 
-3. Orient the nice!view so that the display is towards the rectangular hole in the display holder. From the open end of the display holder, slide the nice!view solder pad side first into the display holder until the solder pads line up with the pogo pins.
+3. Thread a hex nut onto the screw, but don't fully tighten it yet. Allow the PCB to fall down slightly so there is a gap between the pogo pins and the underside of the display holder.
 
    (TODO: add pictures)
 
-4. Push the PCB up so the pogo pins latch onto the nice!view, then tighten the hex nut to secure it together. You will not have access to the screw head, so you may need to hold onto the screw threads to keep it from turning while you tighten the nut.
+4. Orient the nice!view so that the display is towards the rectangular hole in the display holder. From the open end of the display holder, slide the nice!view solder pad side first into the display holder until the solder pads on the nice!view line up with the pogo pins.
 
    (TODO: add pictures)
 
-5. Orient the V-shaped clip so the small notch on the bottom is towards the center of the display holder, then wedge it into the area between the nice!view and the PCB.
+5. Push the PCB up so the pogo pins latch onto the nice!view, then tighten the hex nut to secure it together. You will not have access to the screw head, so you may need to hold onto the screw threads to keep it from turning while you tighten the nut.
+
+   (TODO: add pictures)
+
+6. Orient the V-shaped clip so the small notch on the bottom is towards the center of the display holder, then wedge it into the area between the nice!view and the PCB.
 
    (TODO: add pictures)
 

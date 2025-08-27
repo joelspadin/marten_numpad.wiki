@@ -7,7 +7,7 @@ To build the nice!view display module, you will need:
 | Display holder | 1 | 3D printed |
 | Mounting clip | 1 | 3D printed |
 | V-shaped clip | 1 | 3D printed |
-| 1 mm acrylic sheet | 1 | Laser cut and engraved |
+| 1-1.5 mm acrylic sheet | 1 | Laser cut and engraved |
 | Mill-Max 821-22-005-10-001101 | 1 | Strip of 5 pogo pins |
 | Molex 505110-0692 | 1 | FPC connector |
 | Moled 15018-0057 | 1 | FPC cable, 102 mm length |
@@ -22,7 +22,7 @@ You will also need the following tools:
 | Screwdriver | With bit compatible with your M2 screws |
 | Hex socket | Sized to match your M2 hex nuts |
 | Soldering iron, hot plate, or reflow oven | |
-| Paint | Optional: used to color the margins around the display |
+| Acrylic paint | Optional: used to color the margins around the display |
 | CA glue (super glue) or epoxy | Used to adhere the acrylic plate to the display holder. Gel glue with a brush applicator works well. |
 | Masking tape | Optional: used to prevent paint/glue from getting on the outside surfaces of the acrylic |
 | Toothpick | Optional: for removing excess glue |
@@ -58,7 +58,9 @@ TODO: picture of print orientation and supports
 
 # Acrylic Cover
 
-Use a laser cutter to cut the display cover out of a 1 mm thick sheet of clear acrylic. For a cleaner look, you can also laser engrave the margins around the display and paint it the same color as the case. If the parts come with an adhesive backing paper, do not remove it until you are finished attaching the cover to the display holder to protect the part during assembly.
+Use a laser cutter to cut the display cover out of a 1-1.5 mm thick sheet of clear acrylic. 1 mm will be slightly recessed into the case, while 1.5 mm may stick out a couple tenths of a millimeter above the top of the case depending on tolerances.
+
+For a cleaner look, you can also laser engrave the margins around the display and paint it the same color as the case. If the parts come with an adhesive backing paper, do not remove it yet to protect the part during assembly.
 
 TODO: link to DXF/SVG files.
 
@@ -66,7 +68,7 @@ I used [Ponoko](https://www.ponoko.com/) to cut my parts. Use the .svg file and 
 
 <img height="500" alt="image" src="https://github.com/user-attachments/assets/cfde39d6-eb22-433d-9c7e-2f70dca53432" />
 
-If you laser engraved the part and you want the margin around the display to be a different color than white, paint the area that was engraved. You may want to add an additional layer of masking tape over the unengraved area, as paint may bleed through the adhesive backing paper.
+If you laser engraved the part and you want the margin around the display to be a different color than a rough white, paint the area that was engraved using acrylic paint (or any other paint that bonds well to acrylic). Depending on the type of backing paper used, you may want to add an additional layer of masking tape over the unengraved area, as paint may bleed through the paper.
 
 TODO: picture of area to paint
 
@@ -80,7 +82,7 @@ Next, glue the acrylic to the top of the display holder:
 
     (TODO: picture of area to glue)
 
-3. Orient the acrylic engraved side down, align it with the display holder, and press it onto the glue. You may want to clamp or tape it in place until the glue cures. Remove any excess glue around the sides.
+3. Orient the acrylic engraved side down, align it with the display holder, and press it onto the glue. Center it on the display holder and hold or clamp it in place until the glue cures. Remove any excess glue around the sides.
 4. Once the glue cures, you can remove the masking tape and/or adhesive paper packing from both sides of the acrylic. Peeling the paper on the inside may be difficult, but I was able to do it by using a toothpick and starting at a corner.
 
 # PCB Assembly

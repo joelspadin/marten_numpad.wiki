@@ -13,7 +13,7 @@ To build the nice!view display module, you will need:
 | Moled 15018-0057 | 1 | FPC cable, 102 mm length |
 | M2 x 8 mm screw | 1 | 8 mm length, <= 3.5 mm head diameter |
 | M2 hex nut | 2 | <= 6 mm diameter, <= 1.6 mm thickness |
-| Kapton or other, thin insulating tape | | Needed if using a metal switch plate to prevent the PCB from shorting against it. |
+| Kapton or other, thin, insulating tape | | Needed if using a metal switch plate to prevent the PCB from shorting against it. |
 
 You will also need the following tools:
 

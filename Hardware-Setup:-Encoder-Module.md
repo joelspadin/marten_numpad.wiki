@@ -10,7 +10,7 @@ To build the encoder module, you will need:
 | Würth 9774005243R | 1 | PCB mount threaded spacer |
 | Mill-Max 811-22-002-30-004101 | 2 | Pogo pins |
 | Texas Instruments TPD1E10B06DYAR | 3 | Optional: adds some ESD protection |
-| Kapton or other insulating tape | | Needed if using a metal switch plate to prevent the PCB from shorting against it. |
+| Kapton or other, thin, insulating tape | | Needed if using a metal switch plate to prevent the PCB from shorting against it. |
 | M2 x 4 mm screw | 1 | 4 mm length, <= 3.5 mm head diameter |
 
 You will also need the following tools:

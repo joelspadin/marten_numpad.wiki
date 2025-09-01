@@ -23,9 +23,9 @@ You will also need the following tools:
 | Hex socket | Sized to match your M2 hex nuts |
 | Soldering iron, hot plate, or reflow oven | |
 | Acrylic paint | Optional: used to color the margins around the display |
-| CA glue (super glue) or epoxy | Used to adhere the acrylic plate to the display holder. Gel glue with a brush applicator works well. |
+| CA glue (super glue) or epoxy | Used to adhere the acrylic plate to the display holder. |
 | Masking tape | Optional: used to prevent paint/glue from getting on the outside surfaces of the acrylic |
-| Toothpick | Optional: for removing excess glue |
+| Toothpick | Optional: for applying and removing excess glue |
 | Clamps with soft tips | Optional: for holding acrylic on while the glue cures |
 
 # 3D Printing
@@ -68,7 +68,9 @@ I used [Ponoko](https://www.ponoko.com/) to cut my parts. Use the .svg file and 
 
 <img height="500" alt="image" src="https://github.com/user-attachments/assets/cfde39d6-eb22-433d-9c7e-2f70dca53432" />
 
-If you laser engraved the part and you want the margin around the display to be a different color than a rough white, paint the area that was engraved using acrylic paint (or any other paint that bonds well to acrylic). Depending on the type of backing paper used, you may want to add an additional layer of masking tape over the unengraved area, as paint may bleed through the paper.
+If you laser engraved the part and you want the margin around the display to be a different color than a rough white, paint the area that was engraved using acrylic paint (or any other paint that bonds well to acrylic). Depending on the type of backing paper used, you may want to add an additional layer of masking tape over the unengraved area, as paint may bleed through thinner paper.
+
+Getting the paint to fill in the rough engraved surface may be difficult. For the first layer of paint, make sure to rub it in to the surface, or it will still appear rough and white from the other side. You may need to dilute the paint or use ink (such as a sharpie pen) for the first layer.
 
 TODO: picture of area to paint
 
@@ -78,11 +80,11 @@ Next, glue the acrylic to the top of the display holder:
 
     (TODO: picture of area to mask)
 
-2. Apply a thin layer of glue/epoxy to the top of the display holder. It will spread out under pressure, so you may want to keep it towards the outside edges.
+2. Apply a thin layer of glue/epoxy to the top of the display holder. You can place a small drop of glue on a toothpick and use that to apply the glue.
 
     (TODO: picture of area to glue)
 
-3. Orient the acrylic engraved side down, align it with the display holder, and press it onto the glue. Center it on the display holder and hold or clamp it in place until the glue cures. Remove any excess glue around the sides.
+3. Orient the acrylic engraved side down, align it with the display holder, and press it onto the glue. Center it on the display holder, remove any excess glue around the sides, and hold or clamp it in place until the glue cures.
 4. Once the glue cures, you can remove the masking tape and/or adhesive paper packing from both sides of the acrylic. Peeling the paper on the inside may be difficult, but I was able to do it by using a toothpick and starting at a corner.
 
 # PCB Assembly
